@@ -1,7 +1,12 @@
  Init
+⍝ Set up the server state. Conga comes from the running interpreter's conga.dws,
+⍝ so its APL code always matches the interpreter's Conga shared libraries.
 
- LB_HELP←⎕JSON⊃⎕NGET AcreConfig.ProjectFolder,'lbhelp.json'
+ LB_HELP←⎕JSON⊃⎕NGET ProjectFolder,'lbhelp.json'
  workspaces←⍬
  textDocuments←⍬
  COMP_ID←⍬
- DRC←Conga.Init'APL_LS'
+ :If 9≠#.⎕NC'Conga'
+     'Conga'#.⎕CY'conga'
+ :EndIf
+ DRC←#.Conga.Init'APL_LS'

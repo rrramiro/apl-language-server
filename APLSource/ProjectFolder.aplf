@@ -1,0 +1,9 @@
+ r←ProjectFolder
+⍝ Folder holding lbhelp.json and log.txt, with a trailing slash:
+⍝ the project folder when the source is opened with Cider,
+⍝ otherwise the folder of the built workspace (⎕WSID).
+ :If 9=⎕NC'CiderConfig'
+     r←CiderConfig.HOME,'/'
+ :Else
+     r←⊃1 ⎕NPARTS ⎕WSID
+ :EndIf

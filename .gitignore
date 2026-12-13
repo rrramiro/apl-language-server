@@ -1,4 +1,2 @@
-.acre/
-build
-node_modules/
+build/
 log.txt

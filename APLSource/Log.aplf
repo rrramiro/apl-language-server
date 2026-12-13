@@ -5,6 +5,6 @@
  t←{
      22::⍵ ⎕NCREATE 0
      ⍵ ⎕NTIE 0
- }AcreConfig.ProjectFolder,'log.txt'
+ }ProjectFolder,'log.txt'
  (ts,' ',json,⎕UCS 10)⎕NAPPEND t
  ⎕NUNTIE t

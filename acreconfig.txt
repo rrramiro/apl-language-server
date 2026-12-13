@@ -1,7 +1,0 @@
-:Namespace 
-    CaseCode←'Off'
-    KeepHistory←'Off'
-    Open←''
-    ProjectSpace←'#.LS'
-    StartUp←''
-:EndNamespace 

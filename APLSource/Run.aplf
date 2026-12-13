@@ -37,6 +37,6 @@
 
  :EndWhile
 
- DRC.Close clt
+ {}DRC.Close clt
  ⎕OFF
  ⍝
